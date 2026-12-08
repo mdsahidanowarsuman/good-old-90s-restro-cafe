@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 210" fill="none" role="img" aria-label="Hand-drawn barista mascot brewing fresh cafe food">
+  <g stroke="#294124" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Friendly retro cafe chef/barista with glasses and apron -->
+    <!-- Head & curly 90s hair -->
+    <path d="M64 44 C56 32, 68 18, 84 20 C98 14, 114 24, 110 42 C116 48, 112 58, 106 60" fill="#294124"/>
+    <circle cx="84" cy="54" r="22" fill="#F0E9DA"/>
+    <!-- Round retro glasses -->
+    <circle cx="75" cy="54" r="5.5" fill="#F0E9DA" stroke-width="2.2"/>
+    <circle cx="93" cy="54" r="5.5" fill="#F0E9DA" stroke-width="2.2"/>
+    <line x1="80.5" y1="54" x2="87.5" y2="54" stroke-width="2"/>
+    <circle cx="75" cy="54" r="1.4" fill="#294124" stroke="none"/>
+    <circle cx="93" cy="54" r="1.4" fill="#294124" stroke="none"/>
+    <!-- Warm smile -->
+    <path d="M77 65 Q84 71 92 65" stroke-width="2.2"/>
+    <!-- Apron torso -->
+    <path d="M62 82 C62 76, 106 76, 106 82 L112 152 L56 152 Z" fill="#F0E9DA"/>
+    <path d="M70 82 L72 150 M98 82 L96 150" stroke-width="2"/>
+    <!-- Apron pocket with 90s badge -->
+    <rect x="74" y="106" width="22" height="18" rx="3" fill="#FAA61C" stroke-width="2"/>
+    <!-- Left arm holding tall cold coffee -->
+    <path d="M62 90 C42 98, 36 112, 42 122 L58 118" fill="#F0E9DA"/>
+    <path d="M24 94 L42 94 L39 126 L27 126 Z" fill="#FAA61C"/>
+    <line x1="35" y1="78" x2="33" y2="94" stroke-width="2.4"/>
+    <!-- Right arm tossing sizzling skillet -->
+    <path d="M106 90 C124 96, 134 106, 132 118" fill="none"/>
+    <ellipse cx="144" cy="122" rx="26" ry="9" fill="#294124"/>
+    <ellipse cx="144" cy="120" rx="20" ry="5.5" fill="#FAA61C" stroke-width="2"/>
+    <!-- Steam curls -->
+    <path d="M134 108 C131 100, 138 96, 135 88" stroke-width="2"/>
+    <path d="M148 106 C145 98, 152 93, 149 85" stroke="#FAA61C" stroke-width="2.2"/>
+    <!-- Legs / shoes -->
+    <path d="M72 152 V186 M96 152 V186" stroke-width="3.2"/>
+    <path d="M64 188 H78 M92 188 H108" stroke-width="4"/>
+  </g>
+</svg>

@@ -1,0 +1,735 @@
+<!doctype html>
+<html lang="en" data-asset-base="./">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Good Old 90s Restro Cafe — Barasat, Kolkata</title>
+    <meta
+      name="description"
+      content="Nostalgic 1990s retro restro cafe in Barasat, Kolkata serving Continental, North Indian, Chinese, Oriental, burgers, pastas, fish &amp; chips, momos, cold coffee, shakes, and cheesecakes with warm aesthetic lighting and occasional live music."
+    />
+    <meta property="og:title" content="Good Old 90s Restro Cafe — Barasat, Kolkata" />
+    <meta
+      property="og:description"
+      content="Step back into the cozy 90s at Good Old 90s Restro Cafe in Barasat, Kolkata. Comfort food, cold coffee, cheesecakes, vintage wall art, and unplugged music."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Proza+Libre:wght@600;700;800&family=Yellowtail&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/tokens.css" />
+    <link rel="stylesheet" href="./css/base.css" />
+    <link rel="stylesheet" href="./css/layout.css" />
+    <link rel="stylesheet" href="./css/animations.css" />
+    <link rel="stylesheet" href="./css/pages.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <!-- Fixed Transparent-to-Solid Header -->
+    <header class="site-header" data-site-header>
+      <div class="container header-inner">
+        <a class="brand-link" href="./index.html" aria-label="Good Old 90s Restro Cafe Home">
+          <img class="brand-logo" src="./assets/icons/logo-emblem.svg" alt="" aria-hidden="true" />
+          <span class="brand-wordmark">
+            <span class="brand-script">Good Old</span>
+            <span class="brand-main">90s Restro Cafe</span>
+          </span>
+        </a>
+
+        <div class="header-right">
+          <nav class="site-nav" aria-label="Primary">
+            <a class="nav-link is-active" href="./index.html" aria-current="page">Home</a>
+            <a class="nav-link" href="./pages/story.html">Story</a>
+            <a class="nav-link" href="./pages/menu.html">Menu</a>
+            <a class="nav-link" href="./pages/gallery.html">Gallery</a>
+            <a class="nav-link" href="./pages/contact.html">Contact</a>
+          </nav>
+
+          <button class="btn-stamp" type="button" data-open-booking>Book a Table</button>
+        </div>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          data-menu-toggle
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation" aria-hidden="true" data-mobile-drawer>
+      <ul class="mobile-nav-list">
+        <li><a class="mobile-nav-link is-active" href="./index.html">Home</a></li>
+        <li><a class="mobile-nav-link" href="./pages/story.html">Story</a></li>
+        <li><a class="mobile-nav-link" href="./pages/menu.html">Menu</a></li>
+        <li><a class="mobile-nav-link" href="./pages/gallery.html">Gallery</a></li>
+        <li><a class="mobile-nav-link" href="./pages/contact.html">Contact</a></li>
+      </ul>
+      <button class="btn btn-amber mobile-drawer-cta" type="button" data-open-booking>Book a Table</button>
+    </nav>
+
+    <main id="main-content">
+      <!-- 1. Full-Bleed Atmospheric Hero -->
+      <section class="hero" aria-label="Welcome to Good Old 90s Restro Cafe">
+        <img
+          class="hero-bg"
+          src="./assets/images/hero-interior.jpg"
+          alt="Friends laughing over coffee and snacks inside Good Old 90s Restro Cafe in Barasat with hand-painted 1990s retro wall art and Edison lights"
+          data-parallax-hero
+        />
+        <div class="hero-scrim" aria-hidden="true"></div>
+
+        <div class="container">
+          <div class="hero-content">
+            <h1 class="hero-sticker hero-animate-1" style="margin-bottom: 28px;">
+              Good Old Flavours<br />
+              <span class="script-accent">from</span> the 90s
+            </h1>
+            <div class="btn-group hero-animate-2">
+              <a class="btn btn-forest" href="./pages/menu.html">Explore Our Menu</a>
+              <button class="btn btn-amber" type="button" data-open-booking>Book a Table</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Story Intro Split + Hand-Drawn 90s Barasat Vintage Mural Sketch -->
+      <section class="story-intro" aria-labelledby="story-intro-heading">
+        <div class="container story-intro-grid">
+          <div class="story-intro-copy" data-reveal="left">
+            <p class="kicker">Welcome Back to</p>
+            <h2 id="story-intro-heading" class="section-title">
+              Nostalgic<br />
+              <span class="script-accent">Good Old 90s</span> Vibes!
+            </h2>
+            <p class="lead-copy">
+              Born in the heart of Barasat, Good Old 90s Restro Cafe is where cassette-era memories meet warm plates of Fish &amp; Chips, sizzling pan-fried momos, creamy pastas, and thick cold coffee. Pull up a wooden chair under glowing fairy lights — whether it’s college adda, a cozy date night, or family dinner, every corner feels like your favourite rewind.
+            </p>
+            <a class="btn btn-amber" href="./pages/story.html">Learn More</a>
+          </div>
+
+          <div class="story-intro-art" data-reveal="right">
+            <img
+              src="./assets/icons/vintage-mural-sketch.svg"
+              alt="Hand-drawn monochrome ink illustration of a 1990s Kolkata cafe facade, boombox, guitar, and Ambassador car"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Postage-Stamp Photo Collage Showcase -->
+      <section class="collage-section" aria-labelledby="collage-heading">
+        <div class="container collage-grid">
+          <div class="stamp-cluster" data-reveal="scale">
+            <figure class="stamp-frame stamp-card-primary">
+              <img
+                src="./assets/images/platter-continental.jpg"
+                alt="Golden Fish and Chips, stacked gourmet burger, and creamy Alfredo penne pasta on a wooden cafe table"
+                loading="lazy"
+              />
+            </figure>
+
+            <figure class="stamp-frame stamp-card-secondary">
+              <img
+                src="./assets/images/momos-oriental.jpg"
+                alt="Sizzling pan-fried schezwan momos and wok-tossed chili prawn fried rice"
+                loading="lazy"
+              />
+            </figure>
+
+            <img
+              class="collage-mascot doodle-float"
+              src="./assets/icons/barista-mascot.svg"
+              alt=""
+              aria-hidden="true"
+            />
+          </div>
+
+          <div class="collage-copy" data-reveal="right">
+            <h2 id="collage-heading" class="section-title">
+              Retro<br />
+              <span class="script-accent">flavours</span><br />
+              Made<br />
+              <span class="script-accent">fresh</span> Daily
+            </h2>
+            <p class="lead-copy">
+              From crisp Kolkata-style Fish &amp; Chips and loaded cheeseburgers to fiery wok-tossed Chinese combos and silky New York cheesecakes, every dish is cooked fresh to order without stretching a student budget.
+            </p>
+            <div class="btn-group">
+              <a class="btn btn-forest" href="./pages/menu.html">Explore Our Menu</a>
+              <a class="btn btn-amber" href="tel:+919038474339">Call to Order</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Interactive "See what's cooking!" Dish Anatomy Showcase -->
+      <section class="cooking-section" id="menu-highlights" aria-labelledby="cooking-heading">
+        <div class="container">
+          <div class="cooking-header" data-reveal>
+            <svg class="cooking-sparks" viewBox="0 0 42 32" fill="none" aria-hidden="true">
+              <path d="M8 22 L4 10" stroke="#FAA61C" stroke-width="3.2" stroke-linecap="round" />
+              <path d="M18 16 L24 4" stroke="#FAA61C" stroke-width="3.2" stroke-linecap="round" />
+              <path d="M26 24 L37 18" stroke="#FAA61C" stroke-width="3.2" stroke-linecap="round" />
+            </svg>
+            <h2 id="cooking-heading" class="section-title">
+              See <span class="script-accent">what’s</span> cooking!
+            </h2>
+            <p class="lead-copy">
+              From sizzling pan-fried momos to frosted cold coffee and crisp golden Bhetki, tap any signature below to see what makes our Barasat kitchen buzz.
+            </p>
+          </div>
+
+          <div class="cooking-diagram">
+            <div class="cooking-stage" data-reveal="left">
+              <button
+                type="button"
+                class="dish-plate is-active"
+                data-plate-id="fish-chips,burgers,pastas"
+                aria-label="Inspect Fish and Chips, Gourmet Burgers, and Creamy Pastas"
+              >
+                <img
+                  src="./assets/images/platter-continental.jpg"
+                  alt="Fish and Chips, burger, and creamy Alfredo pasta spread"
+                  loading="lazy"
+                />
+              </button>
+
+              <button
+                type="button"
+                class="dish-plate"
+                data-plate-id="momos"
+                aria-label="Inspect Pan-Fried Momos and Oriental Wok specials"
+              >
+                <img
+                  src="./assets/images/momos-oriental.jpg"
+                  alt="Pan-fried schezwan momos and wok-tossed fried rice"
+                  loading="lazy"
+                />
+              </button>
+
+              <button
+                type="button"
+                class="dish-plate dish-plate--wide"
+                data-plate-id="coffee-shakes"
+                aria-label="Inspect Cold Coffee, Shakes, and Blueberry Cheesecake"
+              >
+                <img
+                  src="./assets/images/coffee-shakes-cheesecake.jpg"
+                  alt="Frosted cold coffee, Oreo brownie milkshake, and blueberry cheesecake"
+                  loading="lazy"
+                />
+              </button>
+            </div>
+
+            <div class="dish-callouts" data-reveal="right">
+              <button type="button" class="callout-item is-active" data-dish-id="fish-chips" aria-pressed="true">
+                <span class="callout-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6.5 12c.94-3.46 4.94-6 8.5-6 3.56 0 6.06 2.54 7 6-.94 3.47-3.44 6-7 6s-7.56-2.53-8.5-6Z" />
+                    <path d="M18 12v.5" />
+                    <path d="M16 17.93a9.77 9.77 0 0 1 0-11.86" />
+                    <path d="M7 10.67C7 8 5.58 5.97 2.73 5.5c-1 1.5-1 5 .23 6.5-1.24 1.5-1.24 5-.23 6.5C5.58 18.03 7 16 7 13.33" />
+                  </svg>
+                </span>
+                <span>
+                  <span class="callout-title">Fish &amp; Chips</span>
+                  <span class="callout-sub">Crispy golden Bhetki fillet &amp; tartar dip</span>
+                </span>
+                <span class="callout-price tabular-nums">₹249</span>
+              </button>
+
+              <button type="button" class="callout-item" data-dish-id="burgers" aria-pressed="false">
+                <span class="callout-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 11h16a8 8 0 0 0-16 0Z" />
+                    <path d="M3 15h18" />
+                    <path d="M5 19h14a2 2 0 0 0 2-2v-2H3v2a2 2 0 0 0 2 2Z" />
+                  </svg>
+                </span>
+                <span>
+                  <span class="callout-title">Gourmet Burgers</span>
+                  <span class="callout-sub">Stacked juicy patties &amp; molten cheddar</span>
+                </span>
+                <span class="callout-price tabular-nums">₹179</span>
+              </button>
+
+              <button type="button" class="callout-item" data-dish-id="pastas" aria-pressed="false">
+                <span class="callout-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 12h18" />
+                    <path d="M5 12a7 7 0 0 0 14 0" />
+                    <path d="M8 9c0-1.5 1-2 1-3.5" />
+                    <path d="M12 9c0-1.5 1-2 1-3.5" />
+                    <path d="M16 9c0-1.5 1-2 1-3.5" />
+                  </svg>
+                </span>
+                <span>
+                  <span class="callout-title">Creamy Pastas</span>
+                  <span class="callout-sub">Alfredo, Arrabbiata &amp; Pink Sauce penne</span>
+                </span>
+                <span class="callout-price tabular-nums">₹199</span>
+              </button>
+
+              <button type="button" class="callout-item" data-dish-id="momos" aria-pressed="false">
+                <span class="callout-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 16c0-5 3.6-9 8-9s8 4 8 9H4Z" />
+                    <path d="M8 10c1 1.5 2 2.5 4 2.5S15 11.5 16 10" />
+                    <path d="M3 19h18" />
+                  </svg>
+                </span>
+                <span>
+                  <span class="callout-title">Pan-Fried Momos</span>
+                  <span class="callout-sub">Sizzling schezwan &amp; chili garlic glaze</span>
+                </span>
+                <span class="callout-price tabular-nums">₹149</span>
+              </button>
+
+              <button type="button" class="callout-item" data-dish-id="coffee-shakes" aria-pressed="false">
+                <span class="callout-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 7h12l-1.5 13h-9L6 7Z" />
+                    <path d="M12 7V3l4-1" />
+                    <path d="M5 7h14" />
+                  </svg>
+                </span>
+                <span>
+                  <span class="callout-title">Cold Coffee &amp; Shakes</span>
+                  <span class="callout-sub">Frosted brews, Oreo shakes &amp; cheesecakes</span>
+                </span>
+                <span class="callout-price tabular-nums">₹139</span>
+              </button>
+
+              <div class="cooking-tasting-note" aria-live="polite">
+                <div>
+                  <strong data-tasting-title>Fish &amp; Chips — ₹249</strong>
+                  <p data-tasting-body>
+                    Our Barasat bestseller — Kolkata-style golden crumb-fried Bhetki served piping hot with house tartar dip, spiced fries, and fresh lemon.
+                  </p>
+                </div>
+                <a class="btn btn-amber" href="./pages/menu.html">Full Menu</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Gather 'Round Banner + Seam Overlap Platter & Hand-Drawn Doodle -->
+      <section class="gather-band" aria-labelledby="gather-heading">
+        <div class="container gather-inner" data-reveal>
+          <h2 id="gather-heading" class="section-title section-title--center">
+            Gather ’round,<br />
+            it’s 90s adda time!
+          </h2>
+          <button class="btn btn-forest" type="button" data-open-booking>Reserve Your Table</button>
+        </div>
+
+        <div class="gather-seam-art">
+          <img
+            class="gather-doodle doodle-rock"
+            src="./assets/icons/retro-jam-doodle.svg"
+            alt=""
+            aria-hidden="true"
+          />
+          <img
+            class="gather-platter"
+            src="./assets/images/north-indian-platter.jpg"
+            alt="Good Old 90s Restro Cafe round wooden sharing platter with butter chicken, smoky tikka kebabs, garlic naan, fish fingers, and masala fries"
+            loading="lazy"
+          />
+        </div>
+      </section>
+
+      <!-- 6. Deep Forest Green Gallery / Instagram Band -->
+      <section class="social-band" id="gallery" aria-labelledby="social-heading">
+        <div class="container">
+          <div class="social-band-header" data-reveal>
+            <h2 id="social-heading" class="section-title section-title--cream">
+              Dine. Chill. Share.<br />
+              Remember.
+            </h2>
+          </div>
+
+          <div class="social-grid" data-reveal>
+            <button type="button" class="social-tile" data-home-gallery-index="0" aria-label="Open photo: The 90s Nostalgia Wall and Adda Corner">
+              <img src="./assets/images/hero-interior.jpg" alt="90s retro cafe wall mural and warm Edison lights" loading="lazy" />
+              <span class="social-tile-overlay">
+                <span class="social-tile-title">90s Wall Art &amp; Adda</span>
+                <span class="social-tile-tag">Ambience &amp; Decor</span>
+              </span>
+            </button>
+
+            <button type="button" class="social-tile" data-home-gallery-index="2" aria-label="Open photo: Unplugged Live Acoustic Evenings">
+              <img src="./assets/images/live-music-vibes.jpg" alt="Acoustic guitarist performing live music inside Good Old 90s Restro Cafe" loading="lazy" />
+              <span class="social-tile-overlay">
+                <span class="social-tile-title">Live Unplugged Nights</span>
+                <span class="social-tile-tag">Occasional Live Music</span>
+              </span>
+            </button>
+
+            <button type="button" class="social-tile" data-home-gallery-index="3" aria-label="Open photo: Frosted Cold Coffee, Shakes and Cheesecake">
+              <img src="./assets/images/coffee-shakes-cheesecake.jpg" alt="Cold coffee, thick Oreo brownie milkshake, and blueberry cheesecake" loading="lazy" />
+              <span class="social-tile-overlay">
+                <span class="social-tile-title">Shakes &amp; Cheesecakes</span>
+                <span class="social-tile-tag">Cold Brews &amp; Desserts</span>
+              </span>
+            </button>
+
+            <button type="button" class="social-tile" data-home-gallery-index="4" aria-label="Open photo: Sizzling Pan-Fried Momos and Wok Rice">
+              <img src="./assets/images/momos-oriental.jpg" alt="Sizzling pan-fried momos and chili prawn fried rice" loading="lazy" />
+              <span class="social-tile-overlay">
+                <span class="social-tile-title">Sizzling Momos &amp; Wok</span>
+                <span class="social-tile-tag">Oriental Favourites</span>
+              </span>
+            </button>
+          </div>
+
+          <div class="social-footer-bar">
+            <div class="btn-group">
+              <a
+                class="btn btn-cream"
+                href="https://www.instagram.com/goodold90srestrocafe/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Follow Us
+              </a>
+              <a class="btn btn-amber" href="./pages/gallery.html">View Full Gallery</a>
+            </div>
+
+            <div class="social-handle-block">
+              <div class="social-handle">@goodold90srestrocafe</div>
+              <div class="social-handle-sub">Follow us on Instagram!</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Opening Hours, Map & Contact Section -->
+      <section class="contact-band" id="contact" aria-labelledby="contact-heading">
+        <div class="container">
+          <div class="contact-band-head" data-reveal>
+            <h2 id="contact-heading" class="section-title section-title--center">
+              Good Times.<br />
+              Always here, Always 90s
+            </h2>
+          </div>
+
+          <!-- Opening Hours + Interactive Barasat Map Strip -->
+          <div class="location-strip" id="hours-map" data-reveal>
+            <div class="hours-panel">
+              <div>
+                <div class="hours-panel-head">
+                  <h3 style="font-size: 26px;">Opening Hours</h3>
+                  <span class="hours-status-text" data-hours-status>Checking Barasat cafe hours…</span>
+                </div>
+
+                <table class="hours-table" aria-label="Good Old 90s Restro Cafe opening hours">
+                  <tbody>
+                    <tr data-day-row="1">
+                      <th scope="row">Monday</th>
+                      <td>11:00 AM – 10:00 PM</td>
+                    </tr>
+                    <tr data-day-row="2">
+                      <th scope="row">Tuesday</th>
+                      <td>11:00 AM – 10:00 PM</td>
+                    </tr>
+                    <tr data-day-row="3">
+                      <th scope="row">Wednesday</th>
+                      <td>11:00 AM – 10:00 PM</td>
+                    </tr>
+                    <tr data-day-row="4">
+                      <th scope="row">Thursday</th>
+                      <td>11:00 AM – 10:00 PM</td>
+                    </tr>
+                    <tr data-day-row="5">
+                      <th scope="row">Friday</th>
+                      <td>11:00 AM – 11:30 PM</td>
+                    </tr>
+                    <tr data-day-row="6">
+                      <th scope="row">Saturday</th>
+                      <td>9:00 AM – 11:30 PM</td>
+                    </tr>
+                    <tr data-day-row="0">
+                      <th scope="row">Sunday</th>
+                      <td>9:00 AM – 11:30 PM</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <p class="hours-note">
+                Open up to 11:30 PM on Fridays, weekends, and festive live-music evenings. Walk-ins welcome; call <a href="tel:+919038474339"><strong>+91 90384 74339</strong></a> for group seating.
+              </p>
+            </div>
+
+            <div class="map-card">
+              <div class="map-embed-wrap">
+                <img
+                  class="map-fallback-art"
+                  src="./assets/icons/barasat-map-bg.svg"
+                  alt="Vintage street map of Barasat showing Good Old 90s Restro Cafe beside Barasat Head Post Office on Jessore Road"
+                />
+                <iframe
+                  class="map-frame"
+                  title="Good Old 90s Restro Cafe Barasat Location Map"
+                  src="https://maps.google.com/maps?q=22.71476,88.4829604&z=16&output=embed"
+                  loading="eager"
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
+              <div class="map-caption">
+                <span>7, Jessore Rd, beside Barasat Head Post Office, Kolkata 700124</span>
+                <a
+                  href="https://maps.app.goo.gl/AC6axPgEQpYKbPsP7"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Open in Google Maps
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Two-Column Contact Split matching mrspringmrsfresh.com -->
+          <div class="contact-split" data-reveal>
+            <div class="contact-info-col">
+              <h3 class="contact-info-title">We’d Love to Hear from You.</h3>
+              <p class="lead-copy">
+                Planning a college reunion, birthday surprise, acoustic jam request, or just reserving your favourite cozy corner? Drop us a note or swing by our Barasat cafe anytime!
+              </p>
+
+              <ul class="contact-meta-list">
+                <li>Phone: <a href="tel:+919038474339">+91 90384 74339</a></li>
+                <li>Instagram: <a href="https://www.instagram.com/goodold90srestrocafe/" target="_blank" rel="noopener noreferrer">@goodold90srestrocafe</a></li>
+                <li>Address: Beside Barasat Head PO, Shibananda Pally, Sethpukur, Barasat, Kolkata 700124</li>
+              </ul>
+
+              <a
+                class="btn btn-forest"
+                href="https://maps.app.goo.gl/AC6axPgEQpYKbPsP7"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Visit Us in Barasat
+              </a>
+
+              <img
+                class="contact-scooter-art doodle-float"
+                src="./assets/icons/vintage-scooter-doodle.svg"
+                alt=""
+                aria-hidden="true"
+              />
+            </div>
+
+            <div>
+              <form class="cafe-form" data-contact-form novalidate>
+                <div class="form-row-2">
+                  <div class="field-group">
+                    <label class="field-label" for="home-name">Your Name</label>
+                    <input class="field-input" id="home-name" name="name" type="text" autocomplete="name" required />
+                    <span class="field-error" data-error-for="name" role="alert"></span>
+                  </div>
+
+                  <div class="field-group">
+                    <label class="field-label" for="home-email">Email Address</label>
+                    <input class="field-input" id="home-email" name="email" type="email" autocomplete="email" required />
+                    <span class="field-error" data-error-for="email" role="alert"></span>
+                  </div>
+                </div>
+
+                <div class="field-group">
+                  <label class="field-label" for="home-message">Your Message</label>
+                  <textarea class="field-textarea" id="home-message" name="message" required></textarea>
+                  <span class="field-error" data-error-for="message" role="alert"></span>
+                </div>
+
+                <div class="form-feedback" data-contact-feedback role="status" aria-live="polite"></div>
+
+                <div class="form-actions">
+                  <button class="btn btn-amber" type="submit">Submit</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer: Forest Green Main Bar + Golden Amber Copyright Strip -->
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <div class="footer-row">
+          <a class="brand-link" href="./index.html" aria-label="Good Old 90s Restro Cafe Home">
+            <img class="brand-logo" src="./assets/icons/logo-emblem.svg" alt="" aria-hidden="true" />
+            <span class="brand-wordmark">
+              <span class="brand-script">Good Old</span>
+              <span class="brand-main">90s Restro Cafe</span>
+            </span>
+          </a>
+
+          <div class="footer-nav-wrap">
+            <div class="footer-nav-row">
+              <a class="footer-link is-active" href="./index.html">Home</a>
+              <a class="footer-link" href="./pages/story.html">Story</a>
+              <a class="footer-link" href="./pages/menu.html">Menu</a>
+              <a class="footer-link" href="./pages/gallery.html">Gallery</a>
+              <a class="footer-link" href="./pages/contact.html">Contact</a>
+              <a
+                class="footer-social"
+                href="https://www.instagram.com/goodold90srestrocafe/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow Good Old 90s Restro Cafe on Instagram"
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                </svg>
+              </a>
+            </div>
+            <div class="footer-meta">
+              <span>Beside Barasat Head Post Office, Kolkata</span>
+              <span aria-hidden="true">·</span>
+              <a href="tel:+919038474339">+91 90384 74339</a>
+              <span aria-hidden="true">·</span>
+              <a href="https://maps.app.goo.gl/AC6axPgEQpYKbPsP7" target="_blank" rel="noopener noreferrer">Google Maps</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom-strip">
+        <div class="container">
+          © 2026 Good Old 90s Restro Cafe, Barasat, Kolkata. All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating Golden Back-to-Top Button -->
+    <button class="back-to-top" type="button" aria-label="Back to top" data-back-to-top>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="m18 15-6-6-6 6" />
+      </svg>
+    </button>
+
+    <!-- Table Reservation Modal -->
+    <div class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="booking-modal-title" aria-hidden="true" data-booking-modal>
+      <div class="modal-dialog">
+        <button class="modal-close" type="button" aria-label="Close reservation dialog" data-modal-close>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+
+        <h2 id="booking-modal-title" class="modal-title">Book a Cozy 90s Table</h2>
+        <p class="modal-subtitle">
+          Reserve your spot at Barasat Head PO · Or call <a href="tel:+919038474339"><strong>+91 90384 74339</strong></a>
+        </p>
+
+        <form class="cafe-form" data-booking-form novalidate>
+          <div class="form-row-2">
+            <div class="field-group">
+              <label class="field-label" for="booking-name">Guest Name</label>
+              <input class="field-input" id="booking-name" name="name" type="text" required />
+              <span class="field-error" data-error-for="name" role="alert"></span>
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="booking-phone">Mobile Number</label>
+              <input class="field-input" id="booking-phone" name="phone" type="tel" placeholder="+91 98XXX XXXXX" required />
+              <span class="field-error" data-error-for="phone" role="alert"></span>
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="field-group">
+              <label class="field-label" for="booking-date">Date</label>
+              <input class="field-input" id="booking-date" name="date" type="date" required />
+              <span class="field-error" data-error-for="date" role="alert"></span>
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="booking-time">Preferred Time</label>
+              <select class="field-select" id="booking-time" name="time" required>
+                <option value="12:30 PM">12:30 PM (Lunch)</option>
+                <option value="2:00 PM">2:00 PM (Afternoon Adda)</option>
+                <option value="5:30 PM">5:30 PM (Coffee &amp; Snacks)</option>
+                <option value="7:30 PM" selected>7:30 PM (Evening Vibes)</option>
+                <option value="9:00 PM">9:00 PM (Dinner)</option>
+              </select>
+              <span class="field-error" data-error-for="time" role="alert"></span>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="booking-guests">Number of Guests</label>
+            <input class="field-input" id="booking-guests" name="guests" type="number" min="1" max="20" value="4" required />
+            <span class="field-error" data-error-for="guests" role="alert"></span>
+          </div>
+
+          <div class="form-feedback" data-booking-feedback role="status" aria-live="polite"></div>
+
+          <div class="form-actions">
+            <button class="btn btn-amber" type="submit">Confirm Table Request</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Photo Lightbox Modal -->
+    <div class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Gallery photo viewer" aria-hidden="true" data-lightbox-modal>
+      <div class="lightbox-dialog">
+        <button class="modal-close" type="button" aria-label="Close photo viewer" data-lightbox-close>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+
+        <div class="lightbox-stage">
+          <img src="./assets/images/hero-interior.jpg" alt="" data-lightbox-img />
+          <button class="lightbox-nav lightbox-nav--prev" type="button" aria-label="Previous photo" data-lightbox-prev>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M19 12H5" />
+              <path d="m12 19-7-7 7-7" />
+            </svg>
+          </button>
+          <button class="lightbox-nav lightbox-nav--next" type="button" aria-label="Next photo" data-lightbox-next>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="lightbox-bar">
+          <div>
+            <div class="lightbox-caption-title" data-lightbox-title></div>
+            <div class="lightbox-caption-sub" data-lightbox-sub></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./js/logic.js" defer></script>
+    <script src="./js/data.js" defer></script>
+    <script src="./js/main.js" defer></script>
+  </body>
+</html>

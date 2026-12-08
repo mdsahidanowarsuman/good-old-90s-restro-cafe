@@ -1,0 +1,1306 @@
+/* ==========================================================================
+   Page Sections: Home, Story, Menu Carousels, Gallery Grid, Hours & Contact
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Full-Bleed Heroes (Home & Inner Pages)
+   -------------------------------------------------------------------------- */
+.hero {
+  position: relative;
+  min-height: 86vh;
+  display: flex;
+  align-items: center;
+  padding: calc(var(--header-height) + 48px) 0 96px;
+  overflow: hidden;
+  background-color: var(--color-forest-deep);
+}
+
+.hero--subpage {
+  min-height: 52vh;
+  padding: calc(var(--header-height) + 56px) 0 72px;
+  justify-content: center;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: -6% 0;
+  width: 100%;
+  height: 112%;
+  object-fit: cover;
+  object-position: center;
+  will-change: transform;
+}
+
+.hero-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(16, 26, 14, 0.56) 0%,
+    rgba(16, 26, 14, 0.34) 48%,
+    rgba(16, 26, 14, 0.66) 100%
+  );
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 780px;
+}
+
+.hero-content--center {
+  text-align: center;
+  margin-inline: auto;
+}
+
+.hero-subtitle {
+  margin: 22px 0 30px;
+  max-width: 52ch;
+  color: var(--color-cream);
+  font-size: 16.5px;
+  font-weight: 500;
+  text-shadow: 0 2px 10px rgba(10, 18, 9, 0.65);
+}
+
+@media (max-width: 767px) {
+  .hero {
+    min-height: 82vh;
+    padding: calc(var(--header-height-mobile) + 44px) 0 64px;
+    align-items: flex-end;
+  }
+  .hero--subpage {
+    min-height: 40vh;
+    align-items: center;
+    padding: calc(var(--header-height-mobile) + 40px) 0 48px;
+  }
+  .hero .btn-group {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .hero .btn {
+    min-width: 210px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   2. Story Intro Split (Welcome Back to Good Old 90s + Vintage Mural Sketch)
+   -------------------------------------------------------------------------- */
+.story-intro {
+  padding: var(--section-py) 0 56px;
+  background-color: var(--color-cream);
+  position: relative;
+  overflow: hidden;
+}
+
+.story-intro-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: 48px;
+  align-items: center;
+}
+
+.story-intro-copy {
+  position: relative;
+  z-index: 2;
+}
+
+.story-intro-copy .lead-copy {
+  margin: 22px 0 28px;
+}
+
+.story-intro-art {
+  position: relative;
+}
+
+.story-intro-art img {
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 960px) {
+  .story-intro {
+    padding: var(--section-py-mobile) 0 36px;
+  }
+  .story-intro-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   3. Postage-Stamp Collage Showcase ("Retro Flavours Made Fresh Daily")
+   -------------------------------------------------------------------------- */
+.collage-section {
+  padding: 40px 0 var(--section-py);
+  background-color: var(--color-cream);
+  position: relative;
+}
+
+.collage-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 56px;
+  align-items: center;
+}
+
+.stamp-cluster {
+  position: relative;
+  min-height: 460px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stamp-card-primary {
+  width: 66%;
+  aspect-ratio: 4 / 3;
+  transform: rotate(-5.5deg) translate(-18%, -12%);
+  z-index: 1;
+}
+
+.stamp-card-primary:hover {
+  transform: rotate(-3.5deg) translate(-18%, -14%) scale(1.02);
+  z-index: 4;
+}
+
+.stamp-card-secondary {
+  position: absolute;
+  right: 4%;
+  bottom: 4%;
+  width: 58%;
+  aspect-ratio: 4 / 3;
+  transform: rotate(4.5deg);
+  z-index: 2;
+}
+
+.stamp-card-secondary:hover {
+  transform: rotate(2.5deg) translateY(-6px) scale(1.02);
+  z-index: 4;
+}
+
+.collage-mascot {
+  position: absolute;
+  left: -10px;
+  bottom: 14px;
+  width: 142px;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.collage-copy {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.collage-copy .section-title {
+  line-height: 1.02;
+}
+
+.collage-copy .lead-copy {
+  margin: 22px 0 28px;
+  text-align: right;
+}
+
+.collage-copy .btn-group {
+  justify-content: flex-end;
+}
+
+@media (max-width: 960px) {
+  .collage-section {
+    padding: 24px 0 var(--section-py-mobile);
+  }
+  .collage-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .stamp-cluster {
+    min-height: 330px;
+  }
+  .collage-mascot {
+    width: 102px;
+    left: 0;
+  }
+  .collage-copy {
+    text-align: left;
+    align-items: flex-start;
+  }
+  .collage-copy .lead-copy {
+    text-align: left;
+  }
+  .collage-copy .btn-group {
+    justify-content: flex-start;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   4. Interactive "See what's cooking!" Platter & Pointer Callouts
+   -------------------------------------------------------------------------- */
+.cooking-section {
+  padding: 56px 0 88px;
+  background-color: var(--color-cream);
+}
+
+.cooking-header {
+  max-width: 460px;
+  margin-bottom: 44px;
+  position: relative;
+}
+
+.cooking-sparks {
+  display: inline-block;
+  width: 34px;
+  height: 28px;
+  margin-bottom: 6px;
+}
+
+.cooking-header .lead-copy {
+  margin-top: 14px;
+}
+
+.cooking-diagram {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 48px;
+  align-items: center;
+}
+
+.cooking-stage {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  align-items: center;
+}
+
+.dish-plate {
+  position: relative;
+  border-radius: 50%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border: 6px solid var(--color-cream-soft);
+  box-shadow: var(--shadow-platter);
+  cursor: pointer;
+  padding: 0;
+  background: var(--color-forest);
+  transition:
+    transform 0.35s var(--ease-out),
+    border-color var(--dur-fast) var(--ease-fast),
+    box-shadow 0.35s var(--ease-out);
+}
+
+.dish-plate img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s var(--ease-out);
+}
+
+.dish-plate:hover img,
+.dish-plate.is-active img {
+  transform: scale(1.07);
+}
+
+.dish-plate.is-active {
+  border-color: var(--color-amber);
+  transform: translateY(-4px);
+}
+
+.dish-plate--wide {
+  grid-column: span 2;
+  width: 72%;
+  margin-inline: auto;
+  border-radius: 180px;
+  aspect-ratio: 16 / 10;
+}
+
+.dish-callouts {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.callout-item {
+  width: 100%;
+  text-align: left;
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 18px;
+  background: transparent;
+  border: 1px solid transparent;
+  border-bottom-color: rgba(41, 65, 36, 0.16);
+  border-radius: var(--radius-card);
+  transition:
+    background-color var(--dur-fast) var(--ease-fast),
+    border-color var(--dur-fast) var(--ease-fast),
+    transform var(--dur-fast) var(--ease-fast);
+}
+
+.callout-item:hover,
+.callout-item.is-active {
+  background-color: var(--color-cream-soft);
+  border-color: var(--color-forest);
+  transform: translateX(4px);
+}
+
+.callout-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1.5px solid var(--color-forest);
+  background: var(--color-cream);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-forest);
+  flex-shrink: 0;
+  transition: background-color var(--dur-fast) var(--ease-fast);
+}
+
+.callout-item.is-active .callout-icon {
+  background-color: var(--color-amber);
+}
+
+.callout-title {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-forest);
+  display: block;
+}
+
+.callout-sub {
+  font-size: 13.5px;
+  color: var(--color-body-muted);
+  display: block;
+  margin-top: 2px;
+}
+
+.callout-price {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--color-forest);
+  white-space: nowrap;
+}
+
+.cooking-tasting-note {
+  margin-top: 18px;
+  padding: 18px 20px;
+  background-color: var(--color-forest);
+  color: var(--color-cream);
+  border-radius: var(--radius-card);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.cooking-tasting-note strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 17px;
+  color: var(--color-amber);
+  margin-bottom: 4px;
+}
+
+.cooking-tasting-note p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: rgba(240, 233, 218, 0.92);
+}
+
+@media (max-width: 960px) {
+  .cooking-diagram {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .cooking-tasting-note {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   5. "Gather 'round, it's 90s time!" + Overlapping Platter Seam
+   -------------------------------------------------------------------------- */
+.gather-band {
+  position: relative;
+  padding: 64px 0 132px;
+  background-color: var(--color-cream);
+  text-align: center;
+  overflow: visible;
+}
+
+.gather-inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.gather-seam-art {
+  position: relative;
+  max-width: var(--container-max);
+  margin: 36px auto -160px;
+  padding-inline: var(--gutter-desktop);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  z-index: 4;
+  pointer-events: none;
+}
+
+.gather-doodle {
+  width: 196px;
+  margin-bottom: 18px;
+}
+
+.gather-platter {
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 7px solid var(--color-cream);
+  box-shadow: var(--shadow-platter);
+  pointer-events: auto;
+  transition: transform 0.5s var(--ease-out);
+}
+
+.gather-platter:hover {
+  transform: rotate(3deg) scale(1.03);
+}
+
+@media (max-width: 767px) {
+  .gather-band {
+    padding: 48px 0 92px;
+  }
+  .gather-seam-art {
+    margin: 28px auto -110px;
+    padding-inline: var(--gutter-mobile);
+  }
+  .gather-doodle {
+    width: 120px;
+  }
+  .gather-platter {
+    width: 174px;
+    height: 174px;
+    border-width: 5px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   6. Deep Forest Green Gallery / Instagram Band ("Dine. Chill. Share. Remember.")
+   -------------------------------------------------------------------------- */
+.social-band {
+  position: relative;
+  background-color: var(--color-forest);
+  color: var(--color-cream);
+  padding: 120px 0 88px;
+}
+
+.social-band-header {
+  max-width: 580px;
+  margin-bottom: 42px;
+}
+
+.social-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.social-tile {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  border-radius: 4px;
+  overflow: hidden;
+  border: 0;
+  padding: 0;
+  background: var(--color-forest-deep);
+  text-align: left;
+}
+
+.social-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s var(--ease-out);
+}
+
+.social-tile:hover img {
+  transform: scale(1.07);
+}
+
+.social-tile-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(16, 26, 14, 0) 42%, rgba(16, 26, 14, 0.84) 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 16px;
+  opacity: 0.92;
+  transition: opacity var(--dur-fast) var(--ease-fast);
+}
+
+.social-tile:hover .social-tile-overlay {
+  opacity: 1;
+}
+
+.social-tile-title {
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-cream);
+}
+
+.social-tile-tag {
+  font-size: 12px;
+  color: var(--color-amber);
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+.social-footer-bar {
+  margin-top: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.social-handle-block {
+  text-align: right;
+}
+
+.social-handle {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--color-cream);
+}
+
+.social-handle-sub {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-amber);
+  margin-top: 4px;
+}
+
+@media (max-width: 960px) {
+  .social-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+}
+
+@media (max-width: 600px) {
+  .social-band {
+    padding: 96px 0 64px;
+  }
+  .social-handle-block {
+    text-align: left;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   7. Hours, Map & Contact Band ("Good Times. Always here, Always 90s")
+   -------------------------------------------------------------------------- */
+.contact-band {
+  padding: var(--section-py) 0;
+  background-color: var(--color-cream);
+}
+
+.contact-band-head {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 56px;
+}
+
+/* Hours + Map Split Strip */
+.location-strip {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: 40px;
+  align-items: stretch;
+  margin-bottom: 72px;
+  padding-bottom: 64px;
+  border-bottom: 1px solid rgba(41, 65, 36, 0.16);
+}
+
+.hours-panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.hours-panel-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.hours-status-text {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--color-forest);
+}
+
+.hours-status-text[data-open='false'] {
+  color: var(--color-body-muted);
+}
+
+.hours-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.hours-table tr {
+  border-bottom: 1px solid rgba(41, 65, 36, 0.24);
+}
+
+.hours-table tr.is-today {
+  background-color: rgba(250, 166, 28, 0.16);
+}
+
+.hours-table th,
+.hours-table td {
+  padding: 12px 6px;
+  font-size: 14.5px;
+}
+
+.hours-table th {
+  text-align: left;
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--color-forest);
+}
+
+.hours-table td {
+  text-align: right;
+  font-weight: 700;
+  color: var(--color-forest);
+  font-variant-numeric: tabular-nums;
+}
+
+.hours-note {
+  font-size: 13.5px;
+  color: var(--color-body-muted);
+  margin: 0;
+}
+
+.map-card {
+  display: flex;
+  flex-direction: column;
+  border: 1.5px solid var(--color-forest);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  background: var(--color-cream-soft);
+  min-height: 360px;
+}
+
+.map-embed-wrap {
+  position: relative;
+  flex: 1;
+  min-height: 300px;
+  background-color: #EAE2CE;
+  overflow: hidden;
+}
+
+.map-fallback-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.map-frame {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+  border: 0;
+  display: block;
+  background: transparent;
+}
+
+.map-caption {
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  background-color: var(--color-cream-soft);
+  border-top: 1px solid rgba(41, 65, 36, 0.16);
+  font-size: 13.5px;
+}
+
+.map-caption a {
+  font-weight: 700;
+  color: var(--color-forest);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.map-caption a:hover {
+  color: var(--color-amber-hover);
+}
+
+/* Contact Split (Left Intro + Scooter Doodle / Right Minimal Hairline Form) */
+.contact-split {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: 56px;
+  align-items: start;
+}
+
+.contact-info-title {
+  font-family: var(--font-sans);
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--color-forest);
+  margin-bottom: 14px;
+}
+
+.contact-info-col .lead-copy {
+  margin-bottom: 24px;
+}
+
+.contact-meta-list {
+  list-style: none;
+  margin: 0 0 26px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14.5px;
+  color: var(--color-body);
+}
+
+.contact-meta-list a {
+  font-weight: 700;
+  color: var(--color-forest);
+}
+
+.contact-meta-list a:hover {
+  color: var(--color-amber-hover);
+}
+
+.contact-scooter-art {
+  margin-top: 34px;
+  width: 230px;
+}
+
+/* Minimal Hairline Form (exact mrspringmrsfresh.com style) */
+.cafe-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-row-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field-label {
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--color-forest);
+}
+
+.field-input,
+.field-textarea,
+.field-select {
+  width: 100%;
+  padding: 12px 14px;
+  background-color: transparent;
+  border: 1.5px solid var(--color-sand-border);
+  border-radius: var(--radius-btn);
+  font-size: 15px;
+  color: var(--color-forest);
+  transition: border-color var(--dur-fast) var(--ease-fast), background-color var(--dur-fast) var(--ease-fast);
+}
+
+.field-input:focus,
+.field-textarea:focus,
+.field-select:focus {
+  outline: none;
+  border-color: var(--color-forest);
+  background-color: var(--color-cream-soft);
+}
+
+.field-input[aria-invalid='true'],
+.field-textarea[aria-invalid='true'] {
+  border-color: var(--color-error);
+}
+
+.field-textarea {
+  min-height: 136px;
+  resize: vertical;
+}
+
+.field-error {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--color-error);
+  min-height: 18px;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 16px;
+}
+
+.form-feedback {
+  padding: 14px 16px;
+  border-radius: var(--radius-btn);
+  font-size: 14px;
+  font-weight: 600;
+  display: none;
+}
+
+.form-feedback.is-success {
+  display: block;
+  background-color: rgba(29, 111, 66, 0.12);
+  border: 1px solid var(--color-success);
+  color: var(--color-forest);
+}
+
+.form-feedback.is-error {
+  display: block;
+  background-color: rgba(180, 35, 24, 0.1);
+  border: 1px solid var(--color-error);
+  color: var(--color-error);
+}
+
+@media (max-width: 900px) {
+  .location-strip,
+  .contact-split {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .form-row-2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   8. Menu Page: Horizontal Dividers, Filter Controls & 3-Up Carousels
+   -------------------------------------------------------------------------- */
+.menu-intro {
+  padding: 72px 0 40px;
+  text-align: center;
+}
+
+.menu-intro .lead-copy {
+  margin: 20px auto 28px;
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.filter-tab {
+  padding: 10px 20px;
+  border: 1.5px solid var(--color-forest);
+  border-radius: var(--radius-btn);
+  background: transparent;
+  color: var(--color-forest);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition:
+    background-color var(--dur-fast) var(--ease-fast),
+    color var(--dur-fast) var(--ease-fast);
+}
+
+.filter-tab:hover {
+  background: rgba(41, 65, 36, 0.08);
+}
+
+.filter-tab.is-active {
+  background: var(--color-forest);
+  color: var(--color-cream);
+}
+
+.menu-catalog {
+  padding: 20px 0 96px;
+}
+
+.menu-category-block {
+  margin-bottom: 72px;
+}
+
+.menu-category-block.is-hidden {
+  display: none;
+}
+
+/* Exact ——— Category Heading ——— hairline rule from mrspringmrsfresh.com/menu */
+.category-divider {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 36px;
+}
+
+.category-divider::before,
+.category-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background-color: rgba(41, 65, 36, 0.35);
+}
+
+.category-divider h2 {
+  font-size: clamp(1.55rem, 2.7vw, 2.2rem);
+  font-weight: 800;
+  color: var(--color-forest);
+  white-space: nowrap;
+}
+
+.carousel-shell {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.carousel-arrow {
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: var(--radius-btn);
+  background-color: var(--color-forest);
+  color: var(--color-amber);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition:
+    background-color var(--dur-fast) var(--ease-fast),
+    transform var(--dur-fast) var(--ease-fast);
+}
+
+.carousel-arrow:hover {
+  background-color: var(--color-forest-deep);
+  transform: scale(1.06);
+}
+
+.carousel-viewport {
+  flex: 1;
+  overflow: hidden;
+}
+
+.carousel-track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 48px) / 3);
+  gap: 24px;
+  transition: transform 0.45s var(--ease-out);
+}
+
+.menu-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 16px 14px 20px;
+  border-radius: var(--radius-card);
+  transition: background-color var(--dur-fast) var(--ease-fast), transform var(--dur-fast) var(--ease-fast);
+}
+
+.menu-card:hover {
+  background-color: var(--color-cream-soft);
+  transform: translateY(-3px);
+}
+
+.menu-card-photo {
+  width: 100%;
+  max-width: 240px;
+  aspect-ratio: 4 / 3;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid var(--color-cream-soft);
+  box-shadow: 0 12px 24px rgba(24, 38, 20, 0.16);
+  margin-bottom: 18px;
+  transition: transform 0.4s var(--ease-out);
+}
+
+.menu-card-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.menu-card:hover .menu-card-photo {
+  transform: scale(1.05);
+}
+
+.menu-card-title {
+  font-family: var(--font-display);
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--color-forest);
+  margin-bottom: 6px;
+}
+
+.menu-card-meta {
+  font-size: 13px;
+  color: var(--color-body-muted);
+  margin-bottom: 8px;
+}
+
+.menu-card-desc {
+  font-size: 14px;
+  color: var(--color-body);
+  line-height: 1.5;
+  margin: 0 0 10px;
+}
+
+.menu-card-price {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--color-forest);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 960px) {
+  .carousel-track {
+    grid-auto-columns: calc((100% - 20px) / 2);
+    gap: 20px;
+  }
+}
+
+@media (max-width: 640px) {
+  .carousel-track {
+    grid-auto-columns: 100%;
+    gap: 16px;
+  }
+  .category-divider h2 {
+    white-space: normal;
+    text-align: center;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   9. Story Page & Gallery Page Specific Layouts
+   -------------------------------------------------------------------------- */
+.story-editorial {
+  padding: 80px 0;
+  text-align: center;
+}
+
+.story-editorial-body {
+  max-width: 68ch;
+  margin: 24px auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.story-pillars {
+  padding: 20px 0 96px;
+}
+
+.pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+}
+
+.pillar-card {
+  padding: 32px 28px;
+  background: var(--color-cream-soft);
+  border: 1px solid rgba(41, 65, 36, 0.16);
+  border-radius: var(--radius-card);
+}
+
+.pillar-num {
+  font-family: var(--font-script);
+  font-size: 32px;
+  color: var(--color-amber);
+  line-height: 1;
+  margin-bottom: 10px;
+}
+
+.pillar-card h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.pillar-card p {
+  margin: 0;
+  font-size: 14.5px;
+  color: var(--color-body);
+}
+
+@media (max-width: 900px) {
+  .pillars-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.gallery-section {
+  padding: 72px 0 96px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 36px;
+}
+
+.gallery-card {
+  position: relative;
+  border: 0;
+  padding: 0;
+  background: var(--color-forest);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  text-align: left;
+  box-shadow: 0 10px 24px rgba(24, 38, 20, 0.14);
+}
+
+.gallery-card.is-hidden {
+  display: none;
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s var(--ease-out);
+}
+
+.gallery-card:hover img {
+  transform: scale(1.06);
+}
+
+.gallery-card-caption {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 36px 18px 16px;
+  background: linear-gradient(180deg, rgba(16, 26, 14, 0) 0%, rgba(16, 26, 14, 0.86) 100%);
+  color: var(--color-cream);
+}
+
+.gallery-card-caption strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 16px;
+}
+
+.gallery-card-caption span {
+  font-size: 12.5px;
+  color: var(--color-amber);
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Contact Page Split (matches mrspringmrsfresh.com/contact) */
+.visit-cafe-section {
+  padding: 76px 0 64px;
+}
+
+.visit-cafe-grid {
+  margin-top: 52px;
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 56px;
+  align-items: start;
+}
+
+.city-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 28px;
+  margin-bottom: 18px;
+}
+
+.city-arrow {
+  color: var(--color-amber);
+  font-size: 24px;
+  line-height: 1;
+}
+
+.visit-quick-links {
+  list-style: none;
+  margin: 24px 0;
+  padding: 0 0 24px;
+  border-bottom: 1px solid rgba(41, 65, 36, 0.35);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.visit-quick-links a {
+  font-size: 13.5px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-forest);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.visit-quick-links a:hover {
+  color: var(--color-amber-hover);
+}
+
+@media (max-width: 860px) {
+  .visit-cafe-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+}

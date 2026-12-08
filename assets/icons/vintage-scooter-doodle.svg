@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 130" fill="none" role="img" aria-label="Hand-drawn vintage 1990s retro scooter doodle">
+  <g stroke="#294124" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Ground wavy ink line -->
+    <path d="M18 114 Q86 108 148 114 T246 112" stroke-width="1.8"/>
+    <!-- Classic 90s Bajaj Chetak style scooter -->
+    <circle cx="72" cy="96" r="16" fill="#F0E9DA"/>
+    <circle cx="72" cy="96" r="6" fill="#FAA61C"/>
+    <circle cx="192" cy="96" r="16" fill="#F0E9DA"/>
+    <circle cx="192" cy="96" r="6" fill="#FAA61C"/>
+    <!-- Scooter rear cowl & seat -->
+    <path d="M46 86 C46 66, 72 56, 108 62 L124 88 L56 90 Z" fill="#F0E9DA"/>
+    <path d="M74 58 C88 52, 114 52, 126 58 L122 66 L72 64 Z" fill="#294124"/>
+    <!-- Footboard & front leg shield -->
+    <path d="M114 88 L158 88 L168 42 L152 38 L144 76 L120 76" fill="#F0E9DA"/>
+    <!-- Front fender -->
+    <path d="M170 92 C174 72, 204 70, 212 90 Z" fill="#F0E9DA"/>
+    <!-- Handlebar & warm round headlamp -->
+    <path d="M158 38 L174 34 L178 44 L160 44 Z" fill="#294124"/>
+    <ellipse cx="180" cy="39" rx="5" ry="6.5" fill="#FAA61C"/>
+    <!-- Retro mirror -->
+    <line x1="164" y1="36" x2="156" y2="20" stroke-width="2"/>
+    <ellipse cx="154" cy="18" rx="7" ry="4" fill="#F0E9DA"/>
+    <!-- Little coffee crate on back rack -->
+    <rect x="44" y="42" width="26" height="18" rx="2" fill="#FAA61C"/>
+    <path d="M52 34 C50 28, 56 26, 54 20 M62 34 C60 28, 66 26, 64 20" stroke-width="1.8"/>
+    <!-- Speed lines & tiny music note -->
+    <path d="M16 74 H34 M12 84 H28" stroke-width="1.8" opacity="0.6"/>
+    <path d="M214 34 V18 L226 14 V28" stroke-width="1.8"/>
+    <circle cx="211" cy="35" r="2.8" fill="#294124"/>
+    <circle cx="223" cy="29" r="2.8" fill="#FAA61C"/>
+  </g>
+</svg>

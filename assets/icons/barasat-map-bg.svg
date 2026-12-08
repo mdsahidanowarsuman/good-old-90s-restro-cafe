@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" fill="none" role="img" aria-label="Illustrated vintage street map of Barasat showing Good Old 90s Restro Cafe beside Barasat Head Post Office on Jessore Road">
+  <!-- Vintage parchment map canvas -->
+  <rect width="640" height="340" fill="#EAE2CE"/>
+  <!-- Soft park & pond blocks (Sethpukur) -->
+  <rect x="38" y="34" width="128" height="82" rx="14" fill="#D5DEC8"/>
+  <ellipse cx="526" cy="248" rx="68" ry="44" fill="#C9D9D0"/>
+  <rect x="444" y="28" width="154" height="68" rx="10" fill="#DDE4D1"/>
+
+  <!-- Neighbourhood side streets -->
+  <g stroke="#FAF5E9" stroke-width="7" stroke-linecap="round">
+    <path d="M0 128 Q160 112 315 138 T640 122"/>
+    <path d="M0 242 Q195 224 378 248 T640 228"/>
+    <path d="M168 0 Q186 155 158 340"/>
+    <path d="M432 0 Q416 170 448 340"/>
+    <path d="M292 142 L268 340"/>
+  </g>
+
+  <!-- Main Highway: Jessore Road (NH-12) -->
+  <path d="M-20 296 Q175 215 335 162 T660 58" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round"/>
+  <path d="M-20 296 Q175 215 335 162 T660 58" stroke="#294124" stroke-width="2" stroke-dasharray="10 8" opacity="0.4"/>
+
+  <!-- Landmark buildings -->
+  <g fill="#F7F2E7" stroke="#294124" stroke-width="1.6">
+    <rect x="218" y="136" width="64" height="36" rx="4"/>
+    <rect x="364" y="182" width="52" height="32" rx="4"/>
+  </g>
+
+  <!-- Road & Area Labels -->
+  <g fill="#294124" font-family="sans-serif" font-weight="700">
+    <text x="58" y="80" font-size="11" opacity="0.7">SHIBANANDA PALLY</text>
+    <text x="486" y="252" font-size="11" opacity="0.7">SETHPUKUR</text>
+    <text x="208" y="128" font-size="10.5" opacity="0.82">Barasat Head PO</text>
+    <text x="468" y="96" font-size="11" opacity="0.72" transform="rotate(-17 468 96)">JESSORE RD (NH-12)</text>
+    <text x="52" y="258" font-size="11" opacity="0.72" transform="rotate(-21 52 258)">TO KOLKATA / COLONY MORE</text>
+  </g>
+
+  <!-- Highlighted Golden Pin for Good Old 90s Restro Cafe -->
+  <g transform="translate(324, 152)">
+    <circle cx="0" cy="4" r="34" fill="#FAA61C" opacity="0.22"/>
+    <circle cx="0" cy="4" r="20" fill="#FAA61C" opacity="0.35"/>
+    <path d="M0 -34 C-13 -34, -22 -24, -22 -12 C-22 4, 0 22, 0 22 C0 22, 22 4, 22 -12 C22 -24, 13 -34, 0 -34 Z" fill="#294124" stroke="#F0E9DA" stroke-width="3"/>
+    <circle cx="0" cy="-13" r="7.5" fill="#FAA61C"/>
+    <!-- Floating map pill label -->
+    <rect x="-102" y="-70" width="204" height="30" rx="4" fill="#294124" stroke="#FAA61C" stroke-width="1.6"/>
+    <text x="0" y="-51" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="800" fill="#F0E9DA">Good Old 90s Restro Cafe</text>
+  </g>
+</svg>

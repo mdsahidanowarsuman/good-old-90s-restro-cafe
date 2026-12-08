@@ -1,0 +1,550 @@
+/* ==========================================================================
+   Global Layout: Transparent-to-Solid Header, Mobile Drawer, Footer,
+   Back-to-Top Control, Table Booking Modal & Gallery Lightbox
+   ========================================================================== */
+
+/* Header — Transparent over Hero on desktop, transitions to solid #294124 */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  height: var(--header-height);
+  display: flex;
+  align-items: center;
+  background-color: transparent;
+  transition:
+    background-color var(--dur-med) var(--ease-out),
+    box-shadow var(--dur-med) var(--ease-out),
+    height var(--dur-med) var(--ease-out);
+}
+
+.site-header::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(16, 26, 14, 0.58) 0%, rgba(16, 26, 14, 0) 100%);
+  pointer-events: none;
+  opacity: 1;
+  transition: opacity var(--dur-med) var(--ease-out);
+}
+
+.site-header.is-scrolled {
+  background-color: var(--color-forest);
+  box-shadow: var(--shadow-header);
+  height: 76px;
+}
+
+.site-header.is-scrolled::before {
+  opacity: 0;
+}
+
+.header-inner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.brand-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  flex-shrink: 0;
+  white-space: nowrap;
+  transition: transform var(--dur-fast) var(--ease-fast);
+}
+
+.brand-link:hover {
+  transform: scale(1.02);
+}
+
+.brand-logo {
+  height: 50px;
+  width: 50px;
+  flex-shrink: 0;
+}
+
+.brand-wordmark {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+
+.brand-script {
+  font-family: var(--font-script);
+  font-size: 17px;
+  color: var(--color-amber);
+  line-height: 0.95;
+  margin-bottom: 1px;
+}
+
+.brand-main {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--color-cream);
+  letter-spacing: -0.01em;
+  text-shadow: 0 2px 6px rgba(15, 25, 13, 0.35);
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.nav-link {
+  position: relative;
+  padding: 6px 0;
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--color-cream);
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: color var(--dur-fast) var(--ease-fast);
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background-color: var(--color-amber);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.25s var(--ease-out);
+}
+
+.nav-link:hover,
+.nav-link.is-active {
+  color: var(--color-white);
+}
+
+.nav-link:hover::after,
+.nav-link.is-active::after {
+  transform: scaleX(1);
+}
+
+/* Mobile Menu Toggle */
+.menu-toggle {
+  display: none;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: 0;
+  color: var(--color-cream);
+  padding: 0;
+}
+
+.menu-toggle svg {
+  width: 26px;
+  height: 26px;
+}
+
+/* Mobile Slide Drawer */
+.mobile-drawer {
+  display: none;
+  position: fixed;
+  top: var(--header-height-mobile);
+  left: 0;
+  right: 0;
+  background-color: var(--color-forest);
+  border-top: 1px solid rgba(240, 233, 218, 0.14);
+  box-shadow: 0 20px 40px rgba(15, 25, 13, 0.35);
+  z-index: 999;
+  padding: 20px 24px 28px;
+  transform: translateY(-14px);
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    transform 0.28s var(--ease-out),
+    opacity 0.28s var(--ease-out);
+}
+
+.mobile-drawer.is-open {
+  display: block;
+  transform: translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.mobile-nav-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  list-style: none;
+  margin: 0 0 20px;
+  padding: 0;
+}
+
+.mobile-nav-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 13px 4px;
+  border-bottom: 1px solid rgba(240, 233, 218, 0.12);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-cream);
+}
+
+.mobile-nav-link.is-active {
+  color: var(--color-amber);
+}
+
+.mobile-drawer-cta {
+  width: 100%;
+}
+
+@media (max-width: 991px) {
+  /* Matches mrspringmrsfresh.com mobile: always solid forest green top bar */
+  .site-header {
+    height: var(--header-height-mobile);
+    background-color: var(--color-forest);
+    box-shadow: var(--shadow-header);
+  }
+  .site-header::before {
+    display: none;
+  }
+  .site-header.is-scrolled {
+    height: var(--header-height-mobile);
+  }
+  .brand-logo {
+    height: 42px;
+    width: 42px;
+  }
+  .brand-script {
+    font-size: 14px;
+  }
+  .brand-main {
+    font-size: 16.5px;
+  }
+  .header-right {
+    display: none;
+  }
+  .menu-toggle {
+    display: inline-flex;
+  }
+}
+
+/* ==========================================================================
+   Footer (Forest Green Main Bar + Golden Amber Bottom Copyright Strip)
+   ========================================================================== */
+
+.site-footer {
+  background-color: var(--color-forest);
+  color: var(--color-cream);
+}
+
+.footer-main {
+  padding: 46px 0 42px;
+}
+
+.footer-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.footer-logo {
+  height: 60px;
+  width: auto;
+}
+
+.footer-nav-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 16px;
+}
+
+.footer-nav-row {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  flex-wrap: wrap;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(240, 233, 218, 0.18);
+}
+
+.footer-link {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--color-cream);
+  white-space: nowrap;
+  transition: color var(--dur-fast) var(--ease-fast);
+}
+
+.footer-link:hover,
+.footer-link.is-active {
+  color: var(--color-amber);
+}
+
+.footer-social {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  color: var(--color-amber);
+  transition: transform var(--dur-fast) var(--ease-fast), color var(--dur-fast) var(--ease-fast);
+}
+
+.footer-social:hover {
+  transform: translateY(-2px);
+  color: var(--color-cream);
+}
+
+.footer-meta {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  color: rgba(240, 233, 218, 0.8);
+}
+
+.footer-meta a:hover {
+  color: var(--color-amber);
+}
+
+.footer-bottom-strip {
+  background-color: var(--color-amber);
+  color: var(--color-forest);
+  padding: 12px 0;
+  text-align: center;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 767px) {
+  .footer-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .footer-nav-wrap {
+    align-items: flex-start;
+    width: 100%;
+  }
+  .footer-nav-row {
+    gap: 18px;
+    width: 100%;
+  }
+}
+
+/* Floating Golden Back-to-Top Button (bottom right, matches reference) */
+.back-to-top {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 900;
+  width: 42px;
+  height: 42px;
+  border: 0;
+  border-radius: var(--radius-btn);
+  background-color: var(--color-amber);
+  color: var(--color-forest);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 20px rgba(24, 38, 20, 0.24);
+  opacity: 0;
+  transform: translateY(14px);
+  pointer-events: none;
+  transition:
+    opacity 0.25s var(--ease-out),
+    transform 0.25s var(--ease-out),
+    background-color var(--dur-fast) var(--ease-fast);
+}
+
+.back-to-top.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.back-to-top:hover {
+  background-color: var(--color-amber-hover);
+  transform: translateY(-2px);
+}
+
+/* ==========================================================================
+   Table Reservation Modal & Photo Lightbox
+   ========================================================================== */
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1500;
+  background-color: rgba(20, 34, 17, 0.78);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.24s var(--ease-out);
+}
+
+.modal-backdrop.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.modal-dialog {
+  position: relative;
+  width: 100%;
+  max-width: 540px;
+  max-height: 92vh;
+  overflow-y: auto;
+  background-color: var(--color-cream);
+  border: 2px solid var(--color-forest);
+  border-radius: var(--radius-card);
+  padding: 34px 32px;
+  box-shadow: var(--shadow-modal);
+  transform: translateY(16px) scale(0.98);
+  transition: transform 0.28s var(--ease-out);
+}
+
+.modal-backdrop.is-open .modal-dialog {
+  transform: translateY(0) scale(1);
+}
+
+.modal-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 10;
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--color-sand-border);
+  border-radius: var(--radius-btn);
+  background: var(--color-cream-soft);
+  color: var(--color-forest);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color var(--dur-fast) var(--ease-fast);
+}
+
+.modal-close:hover {
+  background: var(--color-amber);
+}
+
+.modal-title {
+  font-size: 28px;
+  margin-bottom: 6px;
+}
+
+.modal-subtitle {
+  margin: 0 0 22px;
+  font-size: 14.5px;
+  color: var(--color-body-muted);
+}
+
+/* Lightbox Modal */
+.lightbox-dialog {
+  position: relative;
+  width: 100%;
+  max-width: 920px;
+  background: var(--color-forest-deep);
+  border: 2px solid rgba(240, 233, 218, 0.2);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  box-shadow: var(--shadow-modal);
+}
+
+.lightbox-stage {
+  position: relative;
+  background: #142111;
+  aspect-ratio: 16 / 10;
+  max-height: 70vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lightbox-stage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.lightbox-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 22px;
+  color: var(--color-cream);
+}
+
+.lightbox-caption-title {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-cream);
+}
+
+.lightbox-caption-sub {
+  font-size: 13.5px;
+  color: rgba(240, 233, 218, 0.78);
+  margin-top: 2px;
+}
+
+.lightbox-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: var(--radius-btn);
+  background: var(--color-forest);
+  color: var(--color-amber);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color var(--dur-fast) var(--ease-fast);
+}
+
+.lightbox-nav:hover {
+  background: var(--color-amber);
+  color: var(--color-forest);
+}
+
+.lightbox-nav--prev {
+  left: 14px;
+}
+
+.lightbox-nav--next {
+  right: 14px;
+}

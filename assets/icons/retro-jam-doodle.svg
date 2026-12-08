@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 140" fill="none" role="img" aria-label="Hand-drawn 90s friends strumming guitar and carrying cold coffee">
+  <g stroke="#294124" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Friend 1: carrying guitar & smiling -->
+    <circle cx="54" cy="38" r="16" fill="#F0E9DA"/>
+    <path d="M38 36 C40 20, 68 18, 70 36" fill="#294124"/>
+    <circle cx="49" cy="39" r="1.4" fill="#294124" stroke="none"/>
+    <circle cx="59" cy="39" r="1.4" fill="#294124" stroke="none"/>
+    <path d="M49 46 Q54 50 60 46" stroke-width="2"/>
+    <path d="M42 56 L66 56 L70 98 L38 98 Z" fill="#F0E9DA"/>
+    <!-- Guitar across body -->
+    <ellipse cx="44" cy="80" rx="14" ry="11" transform="rotate(-18 44 80)" fill="#FAA61C"/>
+    <line x1="55" y1="74" x2="88" y2="58" stroke-width="3.5"/>
+    <path d="M46 98 L40 128 M62 98 L68 128" stroke-width="3"/>
+
+    <!-- Friend 2: walking with steaming coffee & cassette -->
+    <circle cx="144" cy="36" r="16" fill="#F0E9DA"/>
+    <path d="M126 34 C132 16, 158 16, 162 36" fill="#FAA61C"/>
+    <circle cx="139" cy="37" r="1.4" fill="#294124" stroke="none"/>
+    <circle cx="149" cy="37" r="1.4" fill="#294124" stroke="none"/>
+    <path d="M139 44 Q144 48 150 44" stroke-width="2"/>
+    <path d="M132 54 L156 54 L162 98 L126 98 Z" fill="#F0E9DA"/>
+    <!-- Coffee cup held high -->
+    <path d="M168 62 L188 62 L184 86 L172 86 Z" fill="#FAA61C"/>
+    <path d="M174 54 C172 48, 178 46, 176 40" stroke-width="2"/>
+    <path d="M154 66 L170 72" stroke-width="2.6"/>
+    <path d="M136 98 L128 128 M152 98 L160 128" stroke-width="3"/>
+
+    <!-- Floating music notes between them -->
+    <path d="M98 30 V14 L112 10 V26" stroke-width="2"/>
+    <circle cx="95" cy="31" r="3" fill="#294124"/>
+    <circle cx="109" cy="27" r="3" fill="#FAA61C"/>
+  </g>
+</svg>
